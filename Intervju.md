@@ -7,3 +7,6 @@
 6) Mogu li korisnici preuzimati bilješke jedni od drugih?
 7) Da li je potrebno omogućiti da korisnik koji nije autor bilješke, može editovati bilješku?
 8) Ako jeste, da li je potrebno da autor to prethodno dozvoli?
+9) Koje sve vrste korisnika postoje?
+10) Da li su svi korisnici ravnopravni ili postoje neke privilegije koje se dodijeljuju određenim korisnicima?
+11) Ako postoje privilegije, koje su to privilegije?
